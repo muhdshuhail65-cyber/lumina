@@ -1,0 +1,6 @@
+{
+  "name": "LUMINA FOCUS",
+  "description": "AI-powered liquid-glass study and learning ecosystem with document analysis, AI tutoring, smart notes, spaced-repetition flashcards, quiz studio, study planner, focus room, and podcast learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
